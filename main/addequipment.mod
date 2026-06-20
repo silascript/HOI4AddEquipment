@@ -1,7 +1,7 @@
-version="15.0"
+version="16.0"
 name="HOI4 Add Equipment"
 path="mod/addequipment/"
 tags={
 	"Utilities"
 }
-supported_version="1.17.*"
+supported_version="1.19.*"
