@@ -1,6 +1,6 @@
-version="16.0"
+version="17.0"
 tags={
 	"Utilities"
 }
 name="HOI4 Add Equipment"
-supported_version="1.19.*"
+supported_version="1.20.*"
